@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: baubaubigabiga
+  description: Python LLM service
+spec:
+  type: service
+  owner: your-team
+  lifecycle: experimental
